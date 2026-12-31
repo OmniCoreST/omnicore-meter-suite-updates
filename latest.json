@@ -1,11 +1,11 @@
 {
-  "version": "1.1.15",
-  "notes": "- Güncelleme indirilmeden önce size sorulur.\n- Güncellemeler artık kurulum penceresi açılmadan kurulur.",
-  "pub_date": "2026-12-31T12:05:55.993Z",
+  "version": "1.1.16",
+  "notes": "- Güncelleme sistemi için bakım sürümü; yeni özellik içermez.",
+  "pub_date": "2026-12-31T12:27:39.756Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR0VVVnhBcE9zWUo3bVpXRTVmWERSSVg2QnVLUjZxeW5VQjNOc1V3dzl1cU0xeE5yN0pBUVk0aGtOZGZnL1M3cTJ3SEhXcFdWMWV1MXZMUkRNQVdnLy9GMjU1ZThyU2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE4NzU0CWZpbGU6T21uaUNvcmUgTWV0ZXIgU3VpdGVfMS4xLjE1X3g2NC1zZXR1cC5leGUKbzdndFl4ZEFYNDJVSUNmS2h1Z3k5V3pmNDYycmlvRVJJQ1R5T1hEdjUzOHQrcTFrZFJvU1pnQ3g2L3J2OGw3YnZJZG9UeDl2N3BjcnNGNlFKYlFSQ0E9PQo=",
-      "url": "https://github.com/OmniCoreST/omnicore-meter-suite-updates/releases/download/v1.1.15/OmniCoreMeterSuite_1.1.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSR0VVVnhBcE9zWUZVZGRsaTd4KzN5Tk9Rd1RWQkdmRkpZV1VUOHB0blNuTzdnbFFJWDVnQk1uQUY0R3BNcCtiaFBpT2I5S1Y5UlJQYWFRaUZJaFNCTnc4VXBLdW1mV0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzIwMDU1CWZpbGU6T21uaUNvcmUgTWV0ZXIgU3VpdGVfMS4xLjE2X3g2NC1zZXR1cC5leGUKMmRVdWUyYlJIMHNabjRKZHpnd0ZqbVV3akhOOFl2a09TOUVoR0ZGN2I0MkdNdGtlN0d4SkV3d1dEMzk5ZVVkeGdFV0VjTThPWWZRdkliTUxNck9yQlE9PQo=",
+      "url": "https://github.com/OmniCoreST/omnicore-meter-suite-updates/releases/download/v1.1.16/OmniCoreMeterSuite_1.1.16_x64-setup.exe"
     }
   }
 }
